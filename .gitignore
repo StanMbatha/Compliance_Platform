@@ -1,0 +1,50 @@
+
+# Virtual environments
+venv/
+.venv/
+.venv-*/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Confidential employee data
+data/
+backups/
+*.db
+*.sqlite
+*.sqlite3
+*.xlsx
+*.xls
+*.csv
+
+# Logs and archives
+logs/
+*.log
+*.zip
+*.rar
+*.7z
+
+# Passwords and environment variables
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Development settings
+.vscode/
+.vs/
+*.pyproj.user
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Build files
+build/
+dist/
+*.egg-info/

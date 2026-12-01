@@ -1,0 +1,16 @@
+# Compliance Management Platform - Dependencies
+# Phase 6: Database Implementation
+
+SQLAlchemy==2.0.43
+alembic==1.13.3
+pytest==8.3.3
+bcrypt==4.2.0
+tksheet>=7.0,<8.0
+tkcalendar>=1.6,<2.0
+openpyxl==3.1.5
+
+# Added in later phases (kept here now so `pip install -r requirements.txt`
+# only ever needs to be run once per phase, not re-run from scratch):
+# bcrypt==4.2.0        -> Phase 9 (password hashing)
+# openpyxl==3.1.5      -> Phase 14 (Excel import/export)
+# pyinstaller==6.10.0  -> Phase 24 (packaging the .exe)
